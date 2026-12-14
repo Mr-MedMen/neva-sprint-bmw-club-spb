@@ -1,0 +1,222 @@
+[
+  {
+    "model": "M4 CSL",
+    "code": "G82",
+    "year": 2022,
+    "color": "#F03932",
+    "paint": "Алый",
+    "acc": 11.5,
+    "top": 302,
+    "grip": 1.04,
+    "source": "https://www.bmw-m.com/en/topics/magazine-article-pool/bmw-m4-csl-g82.html"
+  },
+  {
+    "model": "M5 CS",
+    "code": "F90",
+    "year": 2021,
+    "color": "#24695D",
+    "paint": "Изумруд",
+    "acc": 11.9,
+    "top": 304,
+    "grip": 0.96,
+    "source": "https://www.bmw-m.com/en/topics/magazine-article-pool/cs-modelle-bmw-m.html"
+  },
+  {
+    "model": "M3 CS",
+    "code": "G80",
+    "year": 2023,
+    "color": "#20A6FF",
+    "paint": "Лазурь",
+    "acc": 11.8,
+    "top": 301,
+    "grip": 1.02,
+    "source": "https://www.bmw-m.com/en/topics/magazine-article-pool/cs-modelle-bmw-m.html"
+  },
+  {
+    "model": "M2 CS",
+    "code": "G87",
+    "year": 2025,
+    "color": "#FFBD1A",
+    "paint": "Янтарь",
+    "acc": 11.4,
+    "top": 297,
+    "grip": 1.1,
+    "source": "https://www.bmw-m.com/en/topics/magazine-article-pool/cs-modelle-bmw-m.html"
+  },
+  {
+    "model": "M3 CS Touring",
+    "code": "G81",
+    "year": 2025,
+    "color": "#96D62E",
+    "paint": "Лайм",
+    "acc": 11.7,
+    "top": 300,
+    "grip": 1.05,
+    "source": "https://www.bmw-m.com/en/topics/magazine-article-pool/cs-modelle-bmw-m.html"
+  },
+  {
+    "model": "M5 Touring",
+    "code": "G99",
+    "year": 2024,
+    "color": "#613BD6",
+    "paint": "Фиолетовый",
+    "acc": 12.3,
+    "top": 302,
+    "grip": 0.94,
+    "source": "https://www.press.bmwgroup.com/netherlands/article/detail/T0448534NL/de-geheel-nieuwe-bmw-m5-touring"
+  },
+  {
+    "model": "M8 Competition Coupé",
+    "code": "F92",
+    "year": 2019,
+    "color": "#213CBE",
+    "paint": "Кобальт",
+    "acc": 11.1,
+    "top": 309,
+    "grip": 0.95,
+    "source": "https://www.bmw-m.com/en/topics/magazine-article-pool/bmw-m8-coupe-f92.html"
+  },
+  {
+    "model": "M8 Competition Gran Coupé",
+    "code": "F93",
+    "year": 2020,
+    "color": "#B33469",
+    "paint": "Малина",
+    "acc": 11.3,
+    "top": 306,
+    "grip": 0.96,
+    "source": "https://www.bmw-m.com/en/topics/magazine-article-pool/bmw-m8-gran-coupe-f93.html"
+  },
+  {
+    "model": "M4 Competition Cabrio M xDrive",
+    "code": "G83",
+    "year": 2021,
+    "color": "#00C6BA",
+    "paint": "Бирюза",
+    "acc": 11.7,
+    "top": 300,
+    "grip": 1.04,
+    "source": "https://www.press.bmwgroup.com/global/article/detail/T0332689EN/the-new-bmw-m4-competition-convertible-with-m-xdrive"
+  },
+  {
+    "model": "M6 Coupé Competition Package",
+    "code": "F13",
+    "year": 2015,
+    "color": "#D5732D",
+    "paint": "Медь",
+    "acc": 10.9,
+    "top": 307,
+    "grip": 0.99,
+    "source": "https://www.press.bmwgroup.com/global/article/detail/T0217204EN/more-potent-competition-package-for-bmw-m6-coupe-bmw-m6-gran-coupe-and-bmw-m6-convertible"
+  },
+  {
+    "model": "M3 CSL",
+    "code": "E46",
+    "year": 2003,
+    "color": "#C5CED8",
+    "paint": "Серебро",
+    "acc": 11.4,
+    "top": 297,
+    "grip": 1.13,
+    "source": "https://www.bmw-m.com/en/topics/magazine-article-pool/the-bmw-m3-csl.html"
+  },
+  {
+    "model": "M3 GTS",
+    "code": "E92",
+    "year": 2010,
+    "color": "#FF6200",
+    "paint": "Апельсин",
+    "acc": 11.5,
+    "top": 299,
+    "grip": 1.09,
+    "source": "https://www.bmw-m.com/en/topics/magazine-article-pool/bmw-m3-e92-e90-and-e93.html"
+  },
+  {
+    "model": "M3 Sport Evolution",
+    "code": "E30",
+    "year": 1990,
+    "color": "#303642",
+    "paint": "Графит",
+    "acc": 12.1,
+    "top": 294,
+    "grip": 1.15,
+    "source": "https://www.bmw-m.com/en/topics/magazine-article-pool/bmw-m3-e30-portraet.html"
+  },
+  {
+    "model": "M5",
+    "code": "E60",
+    "year": 2005,
+    "color": "#8434A1",
+    "paint": "Аметист",
+    "acc": 11.2,
+    "top": 305,
+    "grip": 1.01,
+    "source": "https://www.bmw-m.com/en/topics/magazine-article-pool/the-bmw-m5-of-2005.html"
+  },
+  {
+    "model": "Z4 M40i",
+    "code": "G29",
+    "year": 2019,
+    "color": "#FAD6B0",
+    "paint": "Шампань",
+    "acc": 11.6,
+    "top": 296,
+    "grip": 1.12,
+    "source": "https://www.press.bmwgroup.com/global/article/detail/T0284770EN/the-new-bmw-z4"
+  },
+  {
+    "model": "i8 Coupé",
+    "code": "I12",
+    "year": 2018,
+    "color": "#87EDFF",
+    "paint": "Лёд",
+    "acc": 12.4,
+    "top": 298,
+    "grip": 1.02,
+    "source": "https://www.press.bmwgroup.com/global/article/detail/T0277340EN/bmw-at-the-naias-2018-in-detroit"
+  },
+  {
+    "model": "1 Series M Coupé",
+    "code": "E82",
+    "year": 2011,
+    "color": "#F8FAFC",
+    "paint": "Белый",
+    "acc": 11.9,
+    "top": 296,
+    "grip": 1.11,
+    "source": "https://www.bmw-m.com/en/topics/magazine-article-pool/bmw-1er-m-coupe.html"
+  },
+  {
+    "model": "X5 M Competition",
+    "code": "F95",
+    "year": 2023,
+    "color": "#708854",
+    "paint": "Олива",
+    "acc": 12.6,
+    "top": 303,
+    "grip": 0.89,
+    "source": "https://www.press.bmwgroup.com/global/article/detail/T0409039EN/the-new-bmw-x5-m-competition-and-the-new-bmw-x6-m-competition"
+  },
+  {
+    "model": "X6 M Competition",
+    "code": "F96",
+    "year": 2023,
+    "color": "#9F1132",
+    "paint": "Вишня",
+    "acc": 12.2,
+    "top": 305,
+    "grip": 0.91,
+    "source": "https://www.press.bmwgroup.com/global/article/detail/T0409039EN/the-new-bmw-x5-m-competition-and-the-new-bmw-x6-m-competition"
+  },
+  {
+    "model": "M1",
+    "code": "E26",
+    "year": 1978,
+    "color": "#F8E958",
+    "paint": "Лимон",
+    "acc": 11.3,
+    "top": 299,
+    "grip": 1.12,
+    "source": "https://www.bmw-m.com/en/topics/magazine-article-pool/bmw-m1-from-procar-to-icon.html"
+  }
+]

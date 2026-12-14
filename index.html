@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#080f19"><title>NEVA SPRINT · BMW CLUB SPB</title><meta name="description" content="Гонки по улицам Петербурга. Выбери одну из 20 машин и пройди три круга с семью соперниками."><meta property="og:title" content="NEVA SPRINT · BMW CLUB SPB"><meta property="og:description" content="30 км по Петербургу. 20 машин. Семь соперников. Играй прямо с телефона."><meta property="og:image" content="https://mr-medmen.github.io/neva-sprint-bmw-club-spb/preview.jpg"><meta property="og:url" content="https://mr-medmen.github.io/neva-sprint-bmw-club-spb/"><meta property="og:type" content="website">
+<link rel="icon" href="neva-192.png">
+<link rel="apple-touch-icon" href="neva-192.png">
+<link rel="manifest" href="app.webmanifest">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<audio id="rock" preload="auto" loop src="rock.mp3"></audio>
+<canvas id="view"></canvas>
+<div id="load"><div>NEVA SPRINT<small>Санкт-Петербург · Загрузка</small></div></div>
+<main id="garage" hidden>
+<header><div class="brand"><svg viewBox="0 0 46 28"><path d="M1 26 11 2h7L8 26zm11 0L22 2h8l4 14 6-14h6L36 26h-7l-4-15-6 15Z"/></svg>NEVA SPRINT</div>
+<div class="club">САНКТ-ПЕТЕРБУРГ</div><div class="right"><button id="route" aria-label="Схема трассы"><svg viewBox="0 0 32 24"><path d="M4 20h8a4 4 0 0 0 0-8H9a4 4 0 0 1 0-8h14m-3 5 5-5-5-4" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="4" cy="20" r="3"/></svg><span>Трасса</span></button><button id="palace"><svg viewBox="0 0 24 24"><path d="M12 1a8 8 0 0 0-8 8c0 6 8 14 8 14s8-8 8-14a8 8 0 0 0-8-8m0 4a4 4 0 1 1 0 8 4 4 0 0 1 0-8"/></svg>Дворцовая</button><button class="ic" id="music" aria-label="Рок-музыка">♫</button><button class="ic" id="sound" aria-label="Звук">♪</button><button class="ic" id="help" aria-label="Правила">?</button></div></header>
+<section class="identity"><div class="over" id="badge"></div><h1 id="model"></h1><div id="paint"></div></section>
+<div id="specs"></div>
+
+<footer><div class="selector"><button id="prev" class="ic" aria-label="Предыдущий автомобиль">‹</button>
+<button id="all" class="quiet"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z"/></svg> Гараж <span id="counter"></span></button>
+<button id="next" class="ic" aria-label="Следующий автомобиль">›</button></div>
+<div id="actions"><button class="primary" id="battle">Бой · 3 круга</button><button id="cup">Кубок Невы</button><button id="training">Тренировка</button><button id="modules">Модули</button><button id="create">Создать игру</button><button id="join">По коду</button><button id="recordOffline" hidden>Рекорды</button></div></footer>
+</main>
+<main id="hud" hidden>
+<div class="hudtop"><button class="ic" id="quit" aria-label="Выйти из заезда">×</button><div><span class="over" id="place"></span><strong id="clock"></strong></div><div id="distance"></div><button id="mic" hidden class="ic" aria-label="Голосовой чат"><svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10a7 7 0 0 0 14 0m-7 7v5m-4 0h8" stroke="currentColor" stroke-width="2" fill="none"/></svg></button><button id="camera" class="ic" aria-label="Сменить вид камеры"><svg viewBox="0 0 24 24"><path d="M3 6h4l2-3h6l2 3h4q2 0 2 2v10q0 2-2 2H3q-2 0-2-2V8q0-2 2-2" stroke="currentColor" fill="none" stroke-width="2"/><circle cx="12" cy="12.5" r="4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><button id="audio" class="ic" aria-label="Звук">♪</button></div>
+<div id="line"><i id="progress"></i></div><div id="street"></div><div id="names"></div><div id="revival" hidden></div><div id="count"></div><div id="impact"></div>
+<div id="navigator" hidden><svg viewBox="0 0 44 44" aria-hidden="true"><path id="turnArrow" d="M10 38V23Q10 13 20 13H35M25 4L35 13 25 22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/></svg><div><small id="turnTitle"></small><b id="turnMeters"></b></div></div>
+<div id="rack"></div><div id="incoming" role="status" hidden></div>
+<div class="drive">
+<div id="skills"><button id="jump" data-key="jump" aria-label="Полёт, E"></button><button id="fire" data-key="fire" aria-label="Атака, F"></button></div>
+<div><button data-key="left" aria-label="Влево">‹</button><button data-key="right" aria-label="Вправо">›</button></div>
+<div id="gauge"><strong id="speed">0</strong><small>КМ/Ч</small><span id="life"></span></div>
+<div><button data-key="brake">ТОРМОЗ</button><button data-key="boost">НИТРО<i id="boost"></i></button></div>
+</div></main>
+<main id="tour" hidden>
+<div class="inspect"><button class="ic" id="tourClose" aria-label="В гараж">×</button><div><div class="over">Дворцовая набережная</div><strong id="scName"></strong></div><button id="check">Тест · 8 авто</button></div>
+<div class="playbar"><div class="timeline"><span id="scMetres"></span><input id="routePos" type="range" min="0" max="422" value="0" aria-label="Метр набережной"></div>
+<div class="point"><button id="scGo">Пауза</button><button id="perspective">К дворцам</button><button class="primary" id="ride">За руль · 422 м</button></div></div></main>
+<main id="stress" hidden><div class="inspect"><div><div class="over">Дворцовая · 8 BMW</div><strong id="stat"></strong></div><strong id="gTime"></strong><button id="halt">Остановить</button></div><div class="gb"><i id="gLine"></i></div></main>
+<div id="dialog" hidden><section id="sheet" role="dialog" aria-modal="true"><button id="close" class="ic" aria-label="Закрыть">×</button><div id="content"></div></section></div>
+<div id="message" hidden role="status"></div><div id="perf" hidden></div>
+<script>window.NEVA_OFFLINE=true</script><script type="module" src="main.js"></script>
+<div hidden aria-hidden="true"><img id="cloud" src="cloud.webp" alt=""><img id="grit" src="grit.webp" alt=""><img id="facade" src="facade.webp" alt=""></div>
+</body></html>
+
